@@ -1,0 +1,335 @@
+{
+ "episode": "EP05 How Hillside Houses Don't Slide Down | How It Works",
+ "slug": "ep05-hillside-house",
+ "notes": "Pier depth depends on the site: Fine Homebuilding gives 5 to 20 ft as the usual range, with some holes bored deeper; the video shows 20 ft as one example. The concrete-lined ditch is our example house; the Los Angeles code requires interceptor terraces on hillside sites to be paved, but we do not claim that most ditches everywhere are. Counters for nail length and water pressure were removed from the video because we could not source exact numbers for a generic house. The scenes where water washes out the soil, the slope fails, or the wall cracks are 3D simulations of what can happen, not footage of a real event.",
+ "sources": [
+  {
+   "id": "USGS-FS",
+   "title": "Landslide Types and Processes (USGS Fact Sheet 2004-3072)",
+   "url": "https://pubs.usgs.gov/fs/2004/3072/fs-2004-3072.html",
+   "kind": "primary",
+   "opened": "2026-12-14"
+  },
+  {
+   "id": "FHB-83",
+   "title": "Foundations on Hillside Sites (Fine Homebuilding)",
+   "url": "https://finehomebuilding.com/1983/09/01/foundations-on-hillside-sites",
+   "kind": "secondary",
+   "opened": "2026-12-14"
+  },
+  {
+   "id": "EVS",
+   "title": "Installing Drilled Concrete Piers (EV Studio)",
+   "url": "https://evstudio.com/installing-drilled-concrete-piers/",
+   "kind": "secondary",
+   "opened": "2026-12-14"
+  },
+  {
+   "id": "LA-7013",
+   "title": "Los Angeles Building Code, Sec. 91.7013: Erosion Control and Drainage Devices",
+   "url": "https://gocodebook.com/library/us/ca/los-angeles-building/division-70/sec.-91.7013.-erosion-control-and-drainage-devices",
+   "kind": "primary",
+   "opened": "2026-12-14"
+  },
+  {
+   "id": "NPS",
+   "title": "Landslide Hazards (U.S. National Park Service)",
+   "url": "https://home.nps.gov/subjects/geohazards/landslide-hazards.htm",
+   "kind": "primary",
+   "opened": "2026-12-14"
+  },
+  {
+   "id": "USGS-FAQ",
+   "title": "What is a landslide and what causes one? (USGS FAQ)",
+   "url": "https://usgs.gov/faqs/what-a-landslide-and-what-causes-one?page=1",
+   "kind": "primary",
+   "opened": "2026-12-14"
+  },
+  {
+   "id": "WIKI-SN",
+   "title": "Soil nailing (Wikipedia, citing FHWA GEC 7)",
+   "url": "https://en.wikipedia.org/wiki/Soil_nailing",
+   "kind": "secondary",
+   "opened": "2026-12-14"
+  },
+  {
+   "id": "NYSDOT",
+   "title": "Design and Construction Guidelines for the Use of the Special Specification Soil Nail Wall System (NYSDOT)",
+   "url": "https://dot.ny.gov/document/design-construction-guidelines-use-special-specification-soil-nail-wall-system",
+   "kind": "primary",
+   "opened": "2026-12-14"
+  },
+  {
+   "id": "ACI-SHOT",
+   "title": "What is the difference between shotcrete and gunite? (American Shotcrete Association)",
+   "url": "https://shotcrete.org/faq-items/what-is-the-difference-between-shotcrete-and-gunite/",
+   "kind": "secondary",
+   "opened": "2026-12-14"
+  },
+  {
+   "id": "NSF",
+   "title": "Horizontal drains for groundwater removal from hillslopes (NSF Public Access Repository)",
+   "url": "https://par.nsf.gov/biblio/10553608",
+   "kind": "primary",
+   "opened": "2026-12-14"
+  },
+  {
+   "id": "ODOT-834",
+   "title": "Horizontal drains, technical note (Oregon DOT, SPR 834)",
+   "url": "https://www.oregon.gov/ODOT/Programs/ResearchDocuments/SPR834_technical_note.pdf",
+   "kind": "primary",
+   "opened": "2026-12-14"
+  },
+  {
+   "id": "FHWA-RS",
+   "title": "Context Sensitive Rock Slope Design, Section 6.2: Rockfall barriers (FHWA)",
+   "url": "https://www.fhwa.dot.gov/clas/ctip/context_sensitive_rock_slope_design/ch_6_2.aspx",
+   "kind": "primary",
+   "opened": "2026-12-14"
+  },
+  {
+   "id": "FHB-PGB",
+   "title": "Pier and Grade-Beam Foundation (Fine Homebuilding)",
+   "url": "https://finehomebuilding.com/?p=10873",
+   "kind": "secondary",
+   "opened": "2026-12-14"
+  },
+  {
+   "id": "FHWA-NHI",
+   "title": "Soil Nail Walls Reference Manual (FHWA-NHI-14-007)",
+   "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-NHI-14-007.pdf",
+   "kind": "primary",
+   "opened": "2026-12-14"
+  },
+  {
+   "id": "CALTRANS",
+   "title": "Construction Manual, Section 4-68: Subsurface Drains (Caltrans)",
+   "url": "https://dot.ca.gov/programs/construction/construction-manual/section-4-68-subsurface-drains",
+   "kind": "primary",
+   "opened": "2026-12-14"
+  }
+ ],
+ "claims": [
+  {
+   "id": "hook:746b4dcd",
+   "seg": "hook",
+   "text": "Water rushes down the hill and can wash the soil from under the piers; the house can slide away.",
+   "status": "verified",
+   "sources": [
+    "USGS-FS"
+   ],
+   "note": "3D simulation of what can happen. USGS: 'Slope saturation by water is a primary cause of landslides.'"
+  },
+  {
+   "id": "piers:77550931",
+   "seg": "piers",
+   "text": "So you drill deep under every pier, all the way down to solid rock.",
+   "status": "verified",
+   "sources": [
+    "FHB-83"
+   ],
+   "note": "Piers can 'bear directly on rock', anchored in stable strata of earth or rock."
+  },
+  {
+   "id": "piers:10a4a55f",
+   "seg": "piers",
+   "text": "On-screen depth counter: 20 ft.",
+   "status": "verified",
+   "sources": [
+    "FHB-83"
+   ],
+   "note": "Fine Homebuilding: 'Pier depth ranges from 5 ft. to 20 ft.'; rigs bore '20 ft. deep or more'. Adjusted before publishing from 33 ft, for which no source was found."
+  },
+  {
+   "id": "piers:a27bb210",
+   "seg": "piers",
+   "text": "A rig drills each hole to rock. A steel cage goes in. Then concrete fills it.",
+   "status": "verified",
+   "sources": [
+    "EVS"
+   ],
+   "note": "Rig drills the hole (heavier bit once bedrock is reached), rebar cage is lowered, the shaft is filled with concrete by pump."
+  },
+  {
+   "id": "ditch:61149a39",
+   "seg": "ditch",
+   "text": "Dig a ditch above the house; it catches the water and sends it around.",
+   "status": "verified",
+   "sources": [
+    "USGS-FS"
+   ],
+   "note": "Stability increases by 'directing surface water away from the landslide'."
+  },
+  {
+   "id": "ditch:c44d5f68",
+   "seg": "ditch",
+   "text": "This one is lined with concrete, so the water can't dig in.",
+   "status": "verified",
+   "sources": [
+    "LA-7013"
+   ],
+   "note": "LA code requires interceptor terraces on slopes to be paved. Worded about our example only ('this one'), since no source says 'most' are."
+  },
+  {
+   "id": "rain:76e2a69e",
+   "seg": "rain",
+   "text": "The soil soaks it up and gets weaker.",
+   "status": "verified",
+   "sources": [
+    "NPS"
+   ],
+   "note": "Water 'weakens soil and rock by reducing cohesion and increasing the pressure in pore spaces.'"
+  },
+  {
+   "id": "rain:a34db1be",
+   "seg": "rain",
+   "text": "The whole slope can come down at once.",
+   "status": "verified",
+   "sources": [
+    "USGS-FAQ"
+   ],
+   "note": "3D simulation of what can happen. Landslides can be started by rainfall when forces exceed the strength of the slope."
+  },
+  {
+   "id": "nails:317fff7d",
+   "seg": "nails",
+   "text": "Crews drill long steel bars into the slope and lock them in with grout.",
+   "status": "verified",
+   "sources": [
+    "WIKI-SN",
+    "NYSDOT"
+   ],
+   "note": "Bars installed into pre-drilled holes and then grouted into place."
+  },
+  {
+   "id": "nails:399a5a71",
+   "seg": "nails",
+   "text": "They cover the face with shotcrete, concrete sprayed from a hose.",
+   "status": "verified",
+   "sources": [
+    "WIKI-SN",
+    "ACI-SHOT"
+   ],
+   "note": "Facing is often pneumatically applied concrete, known as shotcrete."
+  },
+  {
+   "id": "drains:1cbdfb7a",
+   "seg": "drains",
+   "text": "Rain soaks in behind the wall, gets trapped and pushes; the wall can crack.",
+   "status": "verified",
+   "sources": [
+    "WIKI-SN",
+    "NYSDOT"
+   ],
+   "note": "3D simulation of what can happen. Design must account for hydrostatic forces; maintaining drainage is critical to stability."
+  },
+  {
+   "id": "drains:fbc8d898",
+   "seg": "drains",
+   "text": "Drill long pipes into the hill, full of tiny holes; the water drains away.",
+   "status": "verified",
+   "sources": [
+    "NSF",
+    "ODOT-834"
+   ],
+   "note": "Arrays of perforated pipes drilled into hillslopes for gravity-driven removal of groundwater; an effective means of lowering groundwater."
+  },
+  {
+   "id": "fence:8f405b72",
+   "seg": "fence",
+   "text": "A steel ring-net fence bends, stretches and catches the rock.",
+   "status": "verified",
+   "sources": [
+    "FHWA-RS"
+   ],
+   "note": "Flexible barriers absorb energy through deformation; interlocking rings give the greatest deformation and energy absorption."
+  },
+  {
+   "id": "piers:6969fe07",
+   "seg": "piers",
+   "text": "Concrete beams link every pier; piers and beams form one grid, gripping the hill like the roots of a tree.",
+   "status": "verified",
+   "sources": [
+    "FHB-PGB"
+   ],
+   "note": "'a matrix of grade beams and concrete pilings'; 'the resulting grid grips the hillside like the roots of a giant tree.'"
+  },
+  {
+   "id": "piers:7a2b9b9f",
+   "seg": "piers",
+   "text": "An engineer tests the soil first, then picks how many piers, how wide, and how deep.",
+   "status": "verified",
+   "sources": [
+    "FHB-PGB"
+   ],
+   "note": "After soil testing, the soil engineer recommends the number, diameter and depth of the piers."
+  },
+  {
+   "id": "ditch:f171da9e",
+   "seg": "ditch",
+   "text": "The ditch's floor is tilted to keep the water moving; at the end a down drain carries it down the hill.",
+   "status": "verified",
+   "sources": [
+    "LA-7013"
+   ],
+   "note": "Interceptor terraces need a longitudinal slope of 5% to 12% and reach a down drain within 150 ft."
+  },
+  {
+   "id": "nails:cdac7756",
+   "seg": "nails",
+   "text": "Each nail goes in almost flat, angled slightly down, and ties the loose face to the solid ground behind it.",
+   "status": "verified",
+   "sources": [
+    "FHWA-NHI",
+    "WIKI-SN"
+   ],
+   "note": "Nails are drilled and grouted sub-horizontally, at a slight downward inclination, and transfer loads to the soil mass behind the wall."
+  },
+  {
+   "id": "drains:cf06bedd",
+   "seg": "drains",
+   "text": "No pumps, no power: gravity pulls the water out.",
+   "status": "verified",
+   "sources": [
+    "NSF",
+    "CALTRANS"
+   ],
+   "note": "Gravity-driven removal of groundwater; slotted or perforated PVC pipes in drilled holes to reduce the possibility of slides."
+  },
+  {
+   "id": "drains:7d9ebaca",
+   "seg": "drains",
+   "text": "Behind the shotcrete, drain strips collect the water and lead it away from the wall.",
+   "status": "verified",
+   "sources": [
+    "FHWA-NHI"
+   ],
+   "note": "Strip drains collect water present behind the facing and direct it away from the wall."
+  },
+  {
+   "id": "fence:5d25a680",
+   "seg": "fence",
+   "text": "Net of linked steel rings; brakes on the cables slip and soak up the energy; steel posts anchored in the ground.",
+   "status": "verified",
+   "sources": [
+    "FHWA-RS"
+   ],
+   "note": "Interlocking ring nets; friction brakes in the anchor ropes absorb energy in high-energy impacts; steel posts with grouted anchors."
+  },
+  {
+   "id": "fence:7a38216b",
+   "seg": "fence",
+   "text": "After a big hit, crews clear out the rocks.",
+   "status": "verified",
+   "sources": [
+    "FHWA-RS"
+   ],
+   "note": "Fences need periodic cleaning to remove accumulated rocks and debris."
+  }
+ ],
+ "editor_review": {
+  "by": "Shi",
+  "date": "2026-12-15",
+  "hash": "535a2fa5f508"
+ }
+}
