@@ -1,0 +1,907 @@
+{
+ "episode": "EP06 How a gaming PC works",
+ "slug": "ep06-gaming-pc",
+ "notes": "The graphics card in the video is one example, the ASUS ROG Astral GeForce RTX 5090 OC. Its price, four fans, 80-amp power parts, coating, pin monitoring and 3.8-slot thickness belong to that model. NVIDIA's own RTX 5090 started at $1,999. The 575 watts, 21,760 cores and 32 GB apply to every desktop RTX 5090. The launch price is not today's price. Which case brands builders love is our opinion, not a checked fact. The factory, manager and workbench are comparisons to make the parts easier to picture. The failure scenes are 3D simulations of what can happen, not footage of real events. Slot names and pin positions change between motherboards, so follow your own manual.",
+ "sources": [
+  {
+   "id": "NV-5090",
+   "title": "GeForce RTX 5090 Graphics Cards (NVIDIA)",
+   "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/",
+   "kind": "primary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "NV-GPU",
+   "title": "CPU vs GPU? What's the Difference? (NVIDIA Blog)",
+   "url": "https://blogs.nvidia.com/blog/2009/12/16/whats-the-difference-between-a-cpu-and-a-gpu/",
+   "kind": "primary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "TT-PRICE",
+   "title": "ASUS GeForce RTX 5090, RTX 5080 launch pricing is here (TweakTown)",
+   "url": "https://www.tweaktown.com/news/102890/asus-geforce-rtx-5090-5080-launch-pricing-is-here-rog-astral-costs-3099/index.html",
+   "kind": "secondary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "TH-PRICE",
+   "title": "Asus publishes GeForce RTX 5090 prices (Tom's Hardware)",
+   "url": "https://www.tomshardware.com/pc-components/gpus/asus-publishes-geforce-rtx-5090-prices-usd3-099-for-range-topping-model",
+   "kind": "secondary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "NV-REFLEX",
+   "title": "Introducing NVIDIA Reflex: Optimize and Measure Latency in Competitive Games (NVIDIA)",
+   "url": "https://www.nvidia.com/en-us/geforce/news/reflex-low-latency-platform/",
+   "kind": "primary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "BLINK",
+   "title": "Average duration of a single eye blink, BNID 100706 (Harvard BioNumbers)",
+   "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=100706&ver=4",
+   "kind": "secondary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "CO-CASE",
+   "title": "Mid Tower vs Full Tower PC case: Which do you need? (Corsair)",
+   "url": "https://www.corsair.com/us/en/explorer/diy-builder/cases/mid-tower-vs-full-tower-pc-case-which-do-you-need/",
+   "kind": "secondary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "NZXT-CASE",
+   "title": "What Size PC Case Do I Need? (NZXT)",
+   "url": "https://nzxt.com/blogs/news/what-size-pc-case-do-i-need",
+   "kind": "secondary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "TH-BUILD",
+   "title": "How to Build a PC (Tom's Hardware)",
+   "url": "https://www.tomshardware.com/how-to/build-a-pc",
+   "kind": "secondary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "GN",
+   "title": "Common PC Building Mistakes (Gamers Nexus)",
+   "url": "https://gamersnexus.net/guides/834-common-pc-building-mistakes?showall=1",
+   "kind": "secondary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "IN-BUILD",
+   "title": "How to Build a Gaming PC (Intel)",
+   "url": "https://intel.com/content/www/us/en/gaming/how-to-build-a-gaming-pc.html",
+   "kind": "primary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "C386",
+   "title": "Use the right memory channels to avoid a common DRAM mistake (Club386)",
+   "url": "https://www.club386.com/use-the-right-memory-channels-to-avoid-a-common-dram-mistake/",
+   "kind": "secondary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "CO-RAM",
+   "title": "Which RAM Slots Should You Use? (Corsair)",
+   "url": "https://www.corsair.com/us/en/explorer/diy-builder/memory/which-ram-slots-should-i-use/",
+   "kind": "secondary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "CO-SSD",
+   "title": "SSD Form Factors explained (Corsair)",
+   "url": "https://www.corsair.com/us/en/explorer/diy-builder/storage/ssd-form-factors-explained/",
+   "kind": "secondary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "PG-SINS",
+   "title": "The 11 sins of PC building (PC Gamer)",
+   "url": "https://www.pcgamer.com/youve-probably-committed-at-least-one-of-the-11-sins-of-pc-building/",
+   "kind": "secondary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "CO-PANEL",
+   "title": "How to connect the front panel connectors to your motherboard (Corsair)",
+   "url": "https://www.corsair.com/us/en/explorer/diy-builder/cases/how-do-i-connect-the-front-panel-connectors-to-my-motherboard/",
+   "kind": "secondary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "MSI",
+   "title": "How to fix a PC that shows no sign of power? (MSI Support)",
+   "url": "https://www.msi.com/support/technical_details/VGA_Boot_No_Power",
+   "kind": "primary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "NZXT-LIQ",
+   "title": "Air Cooling Versus Liquid Cooling (NZXT Support)",
+   "url": "https://support.nzxt.com/hc/en-us/articles/1260805236890-What-is-better-Air-Cooling-Versus-Liquid-Cooling",
+   "kind": "primary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "NZXT-HOT",
+   "title": "CPU Hot After Installing a New Cooler? Fixes (NZXT)",
+   "url": "https://nzxt.com/blogs/news/cpu-hot-after-new-cooler",
+   "kind": "primary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "IN-PASTE",
+   "title": "How to Apply Thermal Paste (Intel)",
+   "url": "https://www.intel.com/content/www/us/en/gaming/resources/how-to-apply-thermal-paste.html",
+   "kind": "primary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "LIANLI",
+   "title": "UNI FAN TL LCD (Lian Li)",
+   "url": "https://lian-li.com/product/uni-fan-tl-lcd/",
+   "kind": "primary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "BGR-FAN",
+   "title": "What Direction Should Your PC Fans Point For Better Cooling? (BGR)",
+   "url": "https://www.bgr.com/2280648/which-direction-should-pc-fans-point/",
+   "kind": "secondary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "TH-FAN",
+   "title": "PC Airflow Guide: How to Set Up and Position Your Fans (Tom's Hardware)",
+   "url": "https://tomshardware.com/how-to/set-up-pc-case-fans-for-airflow-and-performance",
+   "kind": "secondary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "NZXT-FAN",
+   "title": "How Many Case Fans Do I Need? Intake, Exhaust & Size (NZXT)",
+   "url": "https://nzxt.com/blogs/news/how-many-case-fans-do-i-need",
+   "kind": "secondary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "ROG-SPEC",
+   "title": "ROG Astral GeForce RTX 5090 OC Edition, tech specs (ASUS ROG)",
+   "url": "https://rog.asus.com/graphics-cards/graphics-cards/rog-astral/rog-astral-rtx5090-o32g-gaming/spec/",
+   "kind": "primary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "TH-MELT",
+   "title": "Why are power connectors melting, and what can you do about it? (Tom's Hardware)",
+   "url": "https://www.tomshardware.com/pc-components/gpus/melting-power-connectors-and-how-to-safeguard-against-them",
+   "kind": "secondary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "TH-16PIN",
+   "title": "Nvidia's Melting 16-Pin Connectors on RTX 4090: All We Know (Tom's Hardware)",
+   "url": "https://www.tomshardware.com/news/nvidia-16-pin-gpu-power-connector-all-we-know",
+   "kind": "secondary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "PG-2X6",
+   "title": "The new 12V-2x6 GPU power connector in initial testing (PC Gamer)",
+   "url": "https://www.pcgamer.com/huzzah-the-new-anti-melting-12v-2x6-gpu-power-connector-duly-doesnt-melt-in-initial-testing",
+   "kind": "secondary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "PG-MELT",
+   "title": "RTX 5090 power connector analysis, February 2025 (PC Gamer)",
+   "url": "https://www.pcgamer.com/hardware/graphics-cards/surely-not-again-worrying-analysis-shows-nvidias-rtx-5090-founders-edition-graphics-card-may-be-prone-to-melting-power-connectors/",
+   "kind": "secondary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "CO-2X6",
+   "title": "Evolving Standards: 12VHPWR and 12V-2x6 (Corsair)",
+   "url": "https://www.corsair.com/us/en/explorer/diy-builder/power-supply-units/evolving-standards-12vhpwr-and-12v-2x6/",
+   "kind": "secondary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "ROG",
+   "title": "ROG Astral GeForce RTX 5090 OC Edition (ASUS ROG)",
+   "url": "https://rog.asus.com/graphics-cards/graphics-cards/rog-astral/rog-astral-rtx5090-o32g-gaming/",
+   "kind": "primary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "CO-PSU",
+   "title": "What is a PSU: Power Supply Units explained (Corsair)",
+   "url": "https://www.corsair.com/us/en/explorer/diy-builder/power-supply-units/what-is-a-psu-power-supply-units-explained/",
+   "kind": "secondary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "NZXT-PSU",
+   "title": "What is a PSU? (NZXT Support)",
+   "url": "https://support.nzxt.com/hc/en-us/articles/1260804604589-What-is-a-PSU",
+   "kind": "secondary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "CO-CPU",
+   "title": "CPU vs GPU: Which is More Important for Gaming? (Corsair)",
+   "url": "https://www.corsair.com/us/en/explorer/diy-builder/blogs/cpu-vs-gpu-which-is-more-important-for-gaming/",
+   "kind": "secondary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "TH-FACE",
+   "title": "AMD Ryzen 9 9950X3D vs Intel Core Ultra 9 285K Faceoff (Tom's Hardware)",
+   "url": "https://www.tomshardware.com/pc-components/cpus/amd-ryzen-9-9950x3d-vs-intel-core-ultra-9-285k-faceoff",
+   "kind": "secondary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "IDC",
+   "title": "Review of The AMD Ryzen 9 9950X3D (IDC)",
+   "url": "https://www.idc.com/resource-center/blog/review-of-the-amd-ryzen-9-9950x3d/",
+   "kind": "secondary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "IN-285K",
+   "title": "Intel Core Ultra 9 Processor 285K, product specifications (Intel)",
+   "url": "https://www.intel.com/content/www/us/en/products/sku/241060/intel-core-ultra-9-processor-285k-36m-cache-up-to-5-70-ghz/specifications.html",
+   "kind": "primary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "STH",
+   "title": "AMD Ryzen 9 9950X3D2 Dual Edition Review (ServeTheHome)",
+   "url": "https://www.servethehome.com/amd-ryzen-9-9950x3d2-dual-edition-review-going-a-bit-higher/",
+   "kind": "secondary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "TH-AMD",
+   "title": "AMD Ryzen 9 9950X3D Review (Tom's Hardware)",
+   "url": "https://www.tomshardware.com/pc-components/cpus/amd-ryzen-9-9950x3d-review",
+   "kind": "secondary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "TH-DIE",
+   "title": "Core Ultra 9 285K die shots and annotations (Tom's Hardware)",
+   "url": "https://www.tomshardware.com/pc-components/cpus/asus-shares-official-die-shots-of-the-core-ultra-9-285k-in-depth-annotations-break-down-intels-disaggregated-approach",
+   "kind": "secondary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "IN-HYB",
+   "title": "How Intel Core Processors Work (Intel)",
+   "url": "https://www.intel.com/content/www/us/en/gaming/resources/how-hybrid-design-works.html",
+   "kind": "primary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "TH-285K",
+   "title": "Intel Core Ultra 9 285K and Core 5 245K Review (Tom's Hardware)",
+   "url": "https://www.tomshardware.com/pc-components/cpus/intel-core-ultra-9-285k-cpu-review",
+   "kind": "secondary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "HWC",
+   "title": "Core Ultra 200S Arrow Lake: New Intel desktop CPUs are here (HWCooling)",
+   "url": "https://www.hwcooling.net/en/core-ultra-200s-arrow-lake-new-intel-desktop-cpus-are-here/",
+   "kind": "secondary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "HP",
+   "title": "Computer Memory vs. Storage (HP Tech Takes)",
+   "url": "https://www.hp.com/us-en/tech-takes/components/comparison/computer-memory-vs-storage.html",
+   "kind": "secondary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "CO-VOL",
+   "title": "Volatile vs Non-Volatile Memory: What's the Difference? (Corsair)",
+   "url": "https://www.corsair.com/us/en/explorer/diy-builder/memory/volatile-vs-non-volatile-memory-whats-the-difference/",
+   "kind": "secondary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "SAMSUNG",
+   "title": "Samsung Announces the 9100 PRO Series SSDs (Samsung)",
+   "url": "https://news.samsung.com/us/samsung-announces-9100-pro-series-ssds-with-breakthrough-pcie-5-0-performance/",
+   "kind": "primary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "TH-PTM",
+   "title": "Thermal Grizzly's phase-changing thermal pad (Tom's Hardware)",
+   "url": "https://www.tomshardware.com/pc-components/thermal-paste/thermal-grizzly-new-thermal-pad-has-a-phase-changing-design",
+   "kind": "secondary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "G3D-PCB",
+   "title": "NVIDIA GeForce RTX 5090 PCB (Guru3D)",
+   "url": "https://www.guru3d.com/story/alleged-nvidia-geforce-rtx-5090-pcb-revealed/",
+   "kind": "secondary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "HH",
+   "title": "NVIDIA GeForce RTX 5090 Founders Edition Review (HotHardware)",
+   "url": "https://hothardware.com/reviews/nvidia-geforce-rtx-5090-review",
+   "kind": "secondary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "IN-BOT",
+   "title": "What Is Bottlenecking My PC? (Intel)",
+   "url": "https://www.intel.com/content/www/us/en/gaming/resources/what-is-bottlenecking-my-pc.html",
+   "kind": "primary",
+   "opened": "2026-12-22"
+  },
+  {
+   "id": "IN-THR",
+   "title": "What Is Throttling and How Can It Be Resolved? (Intel Support)",
+   "url": "https://www.intel.com/content/www/us/en/support/articles/000088048/processors.html",
+   "kind": "primary",
+   "opened": "2026-12-22"
+  }
+ ],
+ "claims": [
+  {
+   "id": "hook:e804f3d3",
+   "seg": "hook",
+   "text": "Inside, 21,760 tiny workers draw your game at the same time.",
+   "status": "verified",
+   "sources": [
+    "NV-5090",
+    "NV-GPU"
+   ],
+   "note": "21,760 CUDA cores on the RTX 5090. 'Workers' is our comparison for cores that run in parallel."
+  },
+  {
+   "id": "hook:b4ac0f6e",
+   "seg": "hook",
+   "text": "The graphics card alone launched at nearly $2,800.",
+   "status": "verified",
+   "sources": [
+    "TT-PRICE",
+    "TH-PRICE"
+   ],
+   "note": "ROG Astral RTX 5090 list price at launch: $2,799.99."
+  },
+  {
+   "id": "hook:05d152d2",
+   "seg": "hook",
+   "text": "It takes less than a blink.",
+   "status": "verified",
+   "sources": [
+    "NV-REFLEX",
+    "BLINK"
+   ],
+   "note": "50 to 100 ms for most gamers, against 0.1 to 0.4 s for a blink."
+  },
+  {
+   "id": "hook:5b103a8a",
+   "seg": "hook",
+   "text": "The most powerful graphics card you can buy.",
+   "status": "verified",
+   "sources": [
+    "NV-5090"
+   ],
+   "note": "NVIDIA: 'the most powerful GeForce GPU ever made'. Consumer gaming cards."
+  },
+  {
+   "id": "case:0f148590",
+   "seg": "case",
+   "text": "A mid tower fits most builds. A full tower has room for bigger radiators and more fans.",
+   "status": "verified",
+   "sources": [
+    "CO-CASE",
+    "NZXT-CASE"
+   ],
+   "note": "Mid towers are enough for most PC gamers; full towers are larger and take bigger cooling."
+  },
+  {
+   "id": "board:721218b0",
+   "seg": "board",
+   "text": "Pros don't start inside the case. They start on the box.",
+   "status": "verified",
+   "sources": [
+    "TH-BUILD",
+    "GN"
+   ],
+   "note": "Fitting CPU, SSD and memory before the case is easier; the board's cardboard box works as a surface."
+  },
+  {
+   "id": "board:2e437301",
+   "seg": "board",
+   "text": "Every road and every power line runs through the motherboard.",
+   "status": "verified",
+   "sources": [
+    "IN-BUILD"
+   ],
+   "note": "Intel: the main circuit board, connected to everything. A factory comparison, not a wiring diagram."
+  },
+  {
+   "id": "cpu:88c74378",
+   "seg": "cpu",
+   "text": "The processor drops into its socket. No pushing. A lever locks it down.",
+   "status": "verified",
+   "sources": [
+    "IN-BUILD",
+    "TH-BUILD"
+   ],
+   "note": "The CPU needs no force to be seated; a small metal lever sits next to the socket."
+  },
+  {
+   "id": "memory:9b253057",
+   "seg": "memory",
+   "text": "Two sticks side by side: on most boards, that puts both on the same channel.",
+   "status": "verified",
+   "sources": [
+    "C386",
+    "CO-RAM"
+   ],
+   "note": "Adjacent modules force most boards into single-channel mode."
+  },
+  {
+   "id": "memory:5ec90416",
+   "seg": "memory",
+   "text": "So you skip a slot. A2 and B2. One stick on each channel.",
+   "status": "verified",
+   "sources": [
+    "CO-RAM",
+    "C386"
+   ],
+   "note": "Slots two and four on most four-slot boards. The board's manual has the final word."
+  },
+  {
+   "id": "ssd:21a9b13a",
+   "seg": "ssd",
+   "text": "The SSD goes onto the board. It takes a screw, and no cables at all.",
+   "status": "verified",
+   "sources": [
+    "CO-SSD",
+    "IN-BUILD"
+   ],
+   "note": "M.2 drives install directly on the motherboard and are held by a tiny screw."
+  },
+  {
+   "id": "panel:218fca8a",
+   "seg": "panel",
+   "text": "Put the front-panel wires on the wrong pins, press the power button, and nothing happens.",
+   "status": "verified",
+   "sources": [
+    "PG-SINS",
+    "CO-PANEL"
+   ],
+   "note": "3D simulation of what can happen. Wired wrong, the power switch is not connected."
+  },
+  {
+   "id": "panel:af00e1d6",
+   "seg": "panel",
+   "text": "So you open the manual and match them, pin by pin.",
+   "status": "verified",
+   "sources": [
+    "CO-PANEL",
+    "TH-BUILD"
+   ],
+   "note": "Pin locations change from board to board."
+  },
+  {
+   "id": "panel:ce0f74b4",
+   "seg": "panel",
+   "text": "The power button just connects two pins for a moment.",
+   "status": "verified",
+   "sources": [
+    "CO-PANEL",
+    "MSI"
+   ],
+   "note": "The switch only bridges two pins, so the PC turns on."
+  },
+  {
+   "id": "cooler:3fecabdc",
+   "seg": "cooler",
+   "text": "A pump pushes liquid from a block on the processor to a radiator, where fans blow the heat away.",
+   "status": "verified",
+   "sources": [
+    "NZXT-LIQ"
+   ],
+   "note": "Cold plate, integrated pump, tubing, radiator, fans."
+  },
+  {
+   "id": "cooler:6de09a14",
+   "seg": "cooler",
+   "text": "The block ships with a thin plastic film. Forget it, and the processor runs hotter.",
+   "status": "verified",
+   "sources": [
+    "NZXT-HOT",
+    "PG-SINS"
+   ],
+   "note": "3D simulation of what can happen. On NZXT Kraken coolers it is a plastic cover over the paste."
+  },
+  {
+   "id": "cooler:8a24f93a",
+   "seg": "cooler",
+   "text": "Underneath, the thermal paste is already on.",
+   "status": "verified",
+   "sources": [
+    "NZXT-HOT",
+    "IN-PASTE"
+   ],
+   "note": "True for many coolers, including the Kraken line; not for every cooler."
+  },
+  {
+   "id": "cooler:c13d04d0",
+   "seg": "cooler",
+   "text": "Metal looks flat, but it's full of tiny gaps. The paste fills them, so heat can flow.",
+   "status": "verified",
+   "sources": [
+    "IN-PASTE"
+   ],
+   "note": "Microscopic imperfections; the paste fills the air gaps."
+  },
+  {
+   "id": "fans:e3d0318f",
+   "seg": "fans",
+   "text": "10 fans, each one with its own little screen.",
+   "status": "verified",
+   "sources": [
+    "LIANLI"
+   ],
+   "note": "Our 3D example build. Fans with a 1.6-inch LCD are a real product."
+  },
+  {
+   "id": "fans:5859d1b1",
+   "seg": "fans",
+   "text": "Point the fans the wrong way, and the hot air stays inside. Everything runs hotter.",
+   "status": "verified",
+   "sources": [
+    "BGR-FAN",
+    "TH-FAN"
+   ],
+   "note": "3D simulation of what can happen. Wrong fan direction disrupts airflow and can raise temperatures."
+  },
+  {
+   "id": "fans:24c8c70a",
+   "seg": "fans",
+   "text": "Cool air comes in at the front and bottom. Hot air goes out the top and back.",
+   "status": "verified",
+   "sources": [
+    "TH-FAN",
+    "NZXT-FAN"
+   ],
+   "note": "The usual intake and exhaust layout."
+  },
+  {
+   "id": "power:1f3c8c17",
+   "seg": "power",
+   "text": "A top card like the RTX 5090 can pull up to 575 watts.",
+   "status": "verified",
+   "sources": [
+    "NV-5090"
+   ],
+   "note": "Total Graphics Power: 575 W."
+  },
+  {
+   "id": "power:74a2bca0",
+   "seg": "power",
+   "text": "All through one cable, the 12V-2x6.",
+   "status": "verified",
+   "sources": [
+    "ROG-SPEC",
+    "TH-MELT"
+   ],
+   "note": "One 16-pin connector on this card."
+  },
+  {
+   "id": "power:252a5823",
+   "seg": "power",
+   "text": "Leave it a little loose, and the connector can overheat.",
+   "status": "verified",
+   "sources": [
+    "TH-16PIN",
+    "TH-MELT",
+    "PG-2X6"
+   ],
+   "note": "3D simulation of what can happen. Poor contact is a known cause, not the only one."
+  },
+  {
+   "id": "power:89f08181",
+   "seg": "power",
+   "text": "Some have even melted.",
+   "status": "verified",
+   "sources": [
+    "PG-MELT",
+    "TH-MELT"
+   ],
+   "note": "Reported cases, including on RTX 5090 cards in 2025."
+  },
+  {
+   "id": "power:cf07ee25",
+   "seg": "power",
+   "text": "The new version has sense pins set deeper inside. If the plug isn't all the way in, the card won't run.",
+   "status": "verified",
+   "sources": [
+    "PG-2X6",
+    "CO-2X6"
+   ],
+   "note": "Sense pins are further recessed; the connector does not function if they are not seated."
+  },
+  {
+   "id": "power:3823b269",
+   "seg": "power",
+   "text": "This card watches its power pins, one by one, and tells you to reseat the cable.",
+   "status": "verified",
+   "sources": [
+    "ROG"
+   ],
+   "note": "ASUS Power Detector+ checks the six power pins. A feature of this card, not of every RTX 5090."
+  },
+  {
+   "id": "psu:bcdce41e",
+   "seg": "psu",
+   "text": "The power supply turns power from the wall into the steady voltages every part needs.",
+   "status": "verified",
+   "sources": [
+    "CO-PSU",
+    "NZXT-PSU"
+   ],
+   "note": "Converts AC from the outlet to low-voltage DC."
+  },
+  {
+   "id": "cpu:ea63f4f8",
+   "seg": "cpu",
+   "text": "The processor runs the game's rules: where you are, what you hit, what moves next.",
+   "status": "verified",
+   "sources": [
+    "CO-CPU",
+    "NV-REFLEX"
+   ],
+   "note": "Physics, AI, player input, and instructions for the GPU."
+  },
+  {
+   "id": "cpu:a490a91a",
+   "seg": "cpu",
+   "text": "Two of today's top chips: AMD's Ryzen 9 9950X3D and Intel's Core Ultra 9 285K.",
+   "status": "verified",
+   "sources": [
+    "TH-FACE",
+    "IDC",
+    "IN-285K"
+   ],
+   "note": "Described as flagships of each brand. Examples, not a ranking."
+  },
+  {
+   "id": "amd:b6be9614",
+   "seg": "amd",
+   "text": "Under AMD's lid, 3 chips: 2 with 8 cores each, and one that talks to the rest of the PC.",
+   "status": "verified",
+   "sources": [
+    "IDC",
+    "STH"
+   ],
+   "note": "Two CCDs with eight cores each, plus the I/O die that links everything."
+  },
+  {
+   "id": "amd:52d6742a",
+   "seg": "amd",
+   "text": "Under one of them, AMD stacked 64 extra megabytes of memory.",
+   "status": "verified",
+   "sources": [
+    "IDC",
+    "TH-AMD"
+   ],
+   "note": "64 MB of 3D V-Cache, below one compute chip."
+  },
+  {
+   "id": "amd:8d539eb1",
+   "seg": "amd",
+   "text": "It keeps more of the game close by, so the cores wait less.",
+   "status": "verified",
+   "sources": [
+    "TH-AMD",
+    "IDC"
+   ],
+   "note": "Helps many games, but not all."
+  },
+  {
+   "id": "intel:050426b3",
+   "seg": "intel",
+   "text": "Intel builds its chip from tiles. The main one holds 24 cores.",
+   "status": "verified",
+   "sources": [
+    "TH-DIE",
+    "IN-285K"
+   ],
+   "note": "The compute tile hosts all the cores and cache."
+  },
+  {
+   "id": "intel:3a924225",
+   "seg": "intel",
+   "text": "8 big cores, up to 5.7 gigahertz. And 16 small ones for everything in the background.",
+   "status": "verified",
+   "sources": [
+    "IN-285K",
+    "IN-HYB"
+   ],
+   "note": "8 Performance-cores and 16 Efficient-cores. Efficient-cores are not limited to background work."
+  },
+  {
+   "id": "intel:894ec9d7",
+   "seg": "intel",
+   "text": "On screen: compute tile made on a 3 nm process.",
+   "status": "verified",
+   "sources": [
+    "TH-285K",
+    "HWC"
+   ],
+   "note": "TSMC N3B."
+  },
+  {
+   "id": "memory:4962d79b",
+   "seg": "memory",
+   "text": "Turn the PC off, and the memory is wiped clean. The SSD keeps everything.",
+   "status": "verified",
+   "sources": [
+    "HP",
+    "CO-VOL"
+   ],
+   "note": "RAM is erased at power off; storage keeps the data."
+  },
+  {
+   "id": "ssd:7cadfcc0",
+   "seg": "ssd",
+   "text": "The fastest ones can read about 14 gigabytes every second.",
+   "status": "verified",
+   "sources": [
+    "SAMSUNG"
+   ],
+   "note": "Samsung 9100 PRO: up to 14,800 MB/s sequential read (4 TB and 8 TB models)."
+  },
+  {
+   "id": "gpu:f4327045",
+   "seg": "gpu",
+   "text": "The shell and four fans come off.",
+   "status": "verified",
+   "sources": [
+    "ROG"
+   ],
+   "note": "Four-fan design of the ROG Astral, the card used as our example."
+  },
+  {
+   "id": "gpu:48489a2a",
+   "seg": "gpu",
+   "text": "Between the chip and the cooler sits a phase-change pad. It softens with heat.",
+   "status": "verified",
+   "sources": [
+    "ROG",
+    "TH-PTM"
+   ],
+   "note": "ASUS lists a phase-change GPU pad; this kind of pad turns from solid to liquid as it warms up."
+  },
+  {
+   "id": "gpu:4b6fa94e",
+   "seg": "gpu",
+   "text": "Around the GPU, 16 memory chips. 32 gigabytes, just for graphics.",
+   "status": "verified",
+   "sources": [
+    "G3D-PCB",
+    "HH",
+    "NV-5090"
+   ],
+   "note": "Sixteen 2 GB GDDR7 modules arranged around the chip."
+  },
+  {
+   "id": "gpu:0af3d630",
+   "seg": "gpu",
+   "text": "A row of tiny power parts. Each one handles up to 80 amps.",
+   "status": "verified",
+   "sources": [
+    "ROG"
+   ],
+   "note": "80-amp MOSFETs on this ASUS card."
+  },
+  {
+   "id": "gpu:736c6c43",
+   "seg": "gpu",
+   "text": "The whole board is wrapped in a thin protective coating.",
+   "status": "verified",
+   "sources": [
+    "ROG"
+   ],
+   "note": "Conformal coating on this ASUS card."
+  },
+  {
+   "id": "gpu:1cf3b8ce",
+   "seg": "gpu",
+   "text": "Put it all back together, and it's nearly 4 slots thick.",
+   "status": "verified",
+   "sources": [
+    "ROG-SPEC"
+   ],
+   "note": "3.8 slots, 76 mm."
+  },
+  {
+   "id": "click:cb4a800f",
+   "seg": "click",
+   "text": "The mouse sends the click down the USB cable. The processor grabs it and updates the game.",
+   "status": "verified",
+   "sources": [
+    "NV-REFLEX"
+   ],
+   "note": "Mouse polling, then simulation, where inputs are applied to the game state."
+  },
+  {
+   "id": "click:8ccc4323",
+   "seg": "click",
+   "text": "It writes a list of orders for the graphics card. The orders wait in a queue, then the card builds the frame.",
+   "status": "verified",
+   "sources": [
+    "NV-REFLEX"
+   ],
+   "note": "Render submission, render queue, GPU render."
+  },
+  {
+   "id": "click:c1e8aaa7",
+   "seg": "click",
+   "text": "The finished frame goes to the monitor line by line. The pixels change color.",
+   "status": "verified",
+   "sources": [
+    "NV-REFLEX"
+   ],
+   "note": "Scanout and pixel response."
+  },
+  {
+   "id": "click:e5537b32",
+   "seg": "click",
+   "text": "For most gamers, that whole trip takes 50 to 100 milliseconds.",
+   "status": "verified",
+   "sources": [
+    "NV-REFLEX"
+   ],
+   "note": "NVIDIA: 'most gamers play on systems with 50-100ms of system latency'."
+  },
+  {
+   "id": "click:1572c630",
+   "seg": "click",
+   "text": "A slow processor makes the graphics card wait.",
+   "status": "verified",
+   "sources": [
+    "IN-BOT",
+    "CO-CPU"
+   ],
+   "note": "A weak CPU with a strong GPU can cause FPS drops in CPU-heavy games."
+  },
+  {
+   "id": "click:8c24d0e5",
+   "seg": "click",
+   "text": "If the heat stays in, everything slows down to survive.",
+   "status": "verified",
+   "sources": [
+    "IN-THR"
+   ],
+   "note": "Processors lower their clock speed when they pass their temperature limit."
+  }
+ ],
+ "editor_review": {
+  "by": "channel editor",
+  "date": "2026-12-22",
+  "hash": "3b124ea9ac6b"
+ }
+}
