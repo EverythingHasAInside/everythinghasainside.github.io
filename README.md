@@ -1,6 +1,6 @@
 # EverythingHasAInside fact checks
 
-Public fact-check pages for the EverythingHasAInside YouTube channel, served at https://thecutplane.github.io/.
+Public fact-check pages for the EverythingHasAInside YouTube channel, served at https://everythinghasainside.github.io/.
 
 Rules (approved by the channel editor, 23/11/2026):
 - Every episode has its own folder (`epNN-slug/index.html`) and its own ledger (`ledgers/epNN-slug.json`).
