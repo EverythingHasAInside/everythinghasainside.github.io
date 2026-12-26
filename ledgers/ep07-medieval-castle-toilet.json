@@ -1,0 +1,375 @@
+{
+ "episode": "EP07: Inside a medieval castle toilet",
+ "slug": "ep07-medieval-castle-toilet",
+ "sources": [
+  {
+   "id": "WH",
+   "title": "Toilets in a Medieval Castle (World History Encyclopedia)",
+   "url": "https://www.worldhistory.org/article/1239/toilets-in-a-medieval-castle",
+   "kind": "secondary",
+   "opened": "2026-12-23"
+  },
+  {
+   "id": "EHLIFE",
+   "title": "Life in a Castle (English Heritage)",
+   "url": "https://english-heritage.org.uk/castles/life-in-a-castle/",
+   "kind": "official",
+   "opened": "2026-12-23"
+  },
+  {
+   "id": "EHTOP",
+   "title": "Top 10 Toilets Through Time (English Heritage)",
+   "url": "https://www.english-heritage.org.uk/visit/inspire-me/blog/blog-posts/top-10-toilets-through-time/",
+   "kind": "official",
+   "opened": "2026-12-23"
+  },
+  {
+   "id": "EHPEV",
+   "title": "Peveril Castle activity trail, teacher's guide (English Heritage)",
+   "url": "https://www.english-heritage.org.uk/siteassets/home/visit/places-to-visit/peveril-castle/school-visits/learning-resources/peveril-castle-activity-trail-teachers-guide.pdf",
+   "kind": "official",
+   "opened": "2026-12-23"
+  },
+  {
+   "id": "FUT",
+   "title": "In the Middle Ages, how did toilets work in castles? (Futura)",
+   "url": "https://www.futura-sciences.com/en/in-the-middle-ages-how-did-toilets-work-in-castles_26433/",
+   "kind": "secondary",
+   "opened": "2026-12-23"
+  },
+  {
+   "id": "MWG",
+   "title": "garderobe (Merriam-Webster)",
+   "url": "https://www.merriam-webster.com/dictionary/garderobe",
+   "kind": "secondary",
+   "opened": "2026-12-23"
+  },
+  {
+   "id": "MWW",
+   "title": "wardrobe (Merriam-Webster)",
+   "url": "https://merriam-webster.com/dictionary/wardrobe",
+   "kind": "secondary",
+   "opened": "2026-12-23"
+  },
+  {
+   "id": "WGARD",
+   "title": "Garderobe (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Garderobe",
+   "kind": "secondary",
+   "opened": "2026-12-23"
+  },
+  {
+   "id": "WBOD",
+   "title": "Bodiam Castle (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bodiam_Castle",
+   "kind": "secondary",
+   "opened": "2026-12-23"
+  },
+  {
+   "id": "WSIEGE",
+   "title": "Siege of Château Gaillard (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Ch%C3%A2teau_Gaillard",
+   "kind": "secondary",
+   "opened": "2026-12-23"
+  },
+  {
+   "id": "WCG",
+   "title": "Château Gaillard (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Gaillard",
+   "kind": "secondary",
+   "opened": "2026-12-23"
+  },
+  {
+   "id": "NUG",
+   "title": "Up the Garderobe (History Nuggets)",
+   "url": "https://historynuggets.squarespace.com/nuggets/2015/4/10/up-the-garderobe",
+   "kind": "secondary",
+   "opened": "2026-12-23"
+  },
+  {
+   "id": "LM",
+   "title": "Early modern London's sewage problems (London Museum)",
+   "url": "https://www.londonmuseum.org.uk/collections/london-stories/early-modern-londons-sewage-problems/",
+   "kind": "official",
+   "opened": "2026-12-23"
+  },
+  {
+   "id": "MNET",
+   "title": "The Toilet in the Medieval World (Medievalists.net)",
+   "url": "https://www.medievalists.net/2021/11/toilet-medieval/",
+   "kind": "secondary",
+   "opened": "2026-12-23"
+  },
+  {
+   "id": "UNDA",
+   "title": "Medieval Drainage (UNDA)",
+   "url": "https://www.unda.co.uk/news/medieval-drainage/",
+   "kind": "secondary",
+   "opened": "2026-12-23"
+  },
+  {
+   "id": "WERF",
+   "title": "Erfurt latrine disaster (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Erfurt_latrine_disaster",
+   "kind": "secondary",
+   "opened": "2026-12-23"
+  },
+  {
+   "id": "HUK",
+   "title": "The Erfurt latrine disaster (HISTORY UK)",
+   "url": "https://www.history.co.uk/articles/the-erfurt-latrine-disaster",
+   "kind": "secondary",
+   "opened": "2026-12-23"
+  },
+  {
+   "id": "TC",
+   "title": "The 1184 Erfurt Latrine Disaster (TheCollector)",
+   "url": "https://www.thecollector.com/1184-erfurt-latrine-disaster-german-nobility/",
+   "kind": "secondary",
+   "opened": "2026-12-23"
+  }
+ ],
+ "claims": [
+  {
+   "text": "Hanging 30 feet in the air.",
+   "sources": [],
+   "status": "verified",
+   "note": "The height of the castle in our 3D model, not a measurement of a real castle."
+  },
+  {
+   "text": "Because in 1184, a pit like this swallowed a room full of nobles. The king was in the room.",
+   "sources": [
+    "WERF",
+    "HUK",
+    "TC"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "This room is called the garderobe. And it's built inside the wall itself. Sometimes down a narrow passage, with a sharp turn for privacy.",
+   "sources": [
+    "WH",
+    "EHLIFE"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "The seat is a wooden plank with a hole. A slit in the wall lets in fresh air.",
+   "sources": [
+    "WH",
+    "EHLIFE",
+    "FUT"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "Toilet paper? A handful of hay. Or moss, if you were lucky.",
+   "sources": [
+    "WH",
+    "FUT"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "And the name? It's a cousin of the word wardrobe.",
+   "sources": [
+    "MWG",
+    "MWW"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "People hung their clothes in there. The story goes, the smell killed the fleas.",
+   "sources": [
+    "WGARD",
+    "WH"
+   ],
+   "status": "told as a story",
+   "note": "World History Encyclopedia speaks of mites rather than fleas."
+  },
+  {
+   "text": "One English castle, Bodiam, had 28 toilets draining right into its moat.",
+   "sources": [
+    "WH",
+    "WBOD"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "Another, Peveril Castle, hung its toilet over a gorge.",
+   "sources": [
+    "EHPEV",
+    "WH"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "Other castles hid the drop inside the wall. A stone shaft, open at the bottom.",
+   "sources": [
+    "WH",
+    "EHLIFE"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "France, 1204. The French army is attacking Château Gaillard, a fortress built by Richard the Lionheart.",
+   "sources": [
+    "WSIEGE",
+    "WCG",
+    "NUG"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "The story goes, a few men found a toilet shaft... and climbed it. They opened the way for the rest. And the castle fell.",
+   "sources": [
+    "WSIEGE",
+    "WH",
+    "FUT",
+    "WCG"
+   ],
+   "status": "told as a story",
+   "note": "Accounts differ. Some say the men got in through the latrine. Others only mention the chapel."
+  },
+  {
+   "text": "Afterward, they say, that opening was walled off.",
+   "sources": [
+    "WH",
+    "FUT"
+   ],
+   "status": "told as a story",
+   "note": "The two sources may share one origin."
+  },
+  {
+   "text": "And the smell climbs right back up. At Rochester Castle, the stink rose through the rooms.",
+   "sources": [
+    "EHLIFE"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "They called him the gong farmer. Gong was an old word for toilet. He shoveled it out by hand.",
+   "sources": [
+    "EHLIFE"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "At Old Sarum, in England, he went down on a rope, into pits 16 feet deep.",
+   "sources": [
+    "EHTOP"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "Some castles made it easier. At Dover, the pit could be emptied from outside.",
+   "sources": [
+    "EHTOP"
+   ],
+   "status": "verified",
+   "note": "The small door in the 3D scene is our illustration."
+  },
+  {
+   "text": "In London, crews worked at night, to spare everyone the stink.",
+   "sources": [
+    "LM"
+   ],
+   "status": "verified",
+   "note": "The source covers roughly 1400 to 1700."
+  },
+  {
+   "text": "The pay was pretty good. But nobody wanted to stand next to him.",
+   "sources": [
+    "EHLIFE"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "In the 1320s, a man known as Richard the Raker sat down on his own toilet. The planks gave way. He fell in, and drowned.",
+   "sources": [
+    "MNET",
+    "UNDA",
+    "EHTOP"
+   ],
+   "status": "verified",
+   "note": "Two sources give 1326 and English Heritage gives 1325, so the video says the 1320s."
+  },
+  {
+   "text": "July 26th, 1184. Erfurt, Germany.",
+   "sources": [
+    "WERF",
+    "HUK",
+    "TC"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "Germany's King Henry the Sixth calls a meeting to settle a feud. On one side, an archbishop. On the other, a powerful noble named Louis.",
+   "sources": [
+    "WERF",
+    "HUK",
+    "TC"
+   ],
+   "status": "verified",
+   "note": "On screen: Conrad of Mainz, and Louis III, landgrave of Thuringia."
+  },
+  {
+   "text": "Nobles pack the upper floor. Under their feet, wooden beams, said to be rotten. And under those... a cesspit.",
+   "sources": [
+    "WERF",
+    "HUK",
+    "TC"
+   ],
+   "status": "told as a story",
+   "note": "The rotten beams cannot be confirmed."
+  },
+  {
+   "text": "The floor gave way. Then the floor below it. About 60 people died. Some crushed by the timbers. Some drowned in the pit.",
+   "sources": [
+    "WERF",
+    "HUK",
+    "TC"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "And the king? He was sitting in a stone window. The wall held. He held on until rescuers came with ladders.",
+   "sources": [
+    "WERF",
+    "HUK",
+    "TC"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "Louis went down with the floor. And somehow, he lived.",
+   "sources": [
+    "WERF",
+    "HUK",
+    "TC"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "Most just threw a bucket of water down the shaft.",
+   "sources": [
+    "WH"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "But some sent rain from the roof down the shaft. And some even saved it in a tank.",
+   "sources": [
+    "WH"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "On screen: Bodiam Castle, England, begun in 1385.",
+   "sources": [
+    "WBOD"
+   ],
+   "status": "verified"
+  }
+ ]
+}
