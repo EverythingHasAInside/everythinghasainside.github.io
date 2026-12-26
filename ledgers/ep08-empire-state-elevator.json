@@ -1,0 +1,464 @@
+{
+ "episode": "EP08: The elevator that fell 75 floors (Empire State Building, 1945)",
+ "slug": "ep08-empire-state-elevator",
+ "sources": [
+  {
+   "id": "EW75",
+   "title": "75 Years, 75 Floors (Elevator World)",
+   "url": "https://elevatorworld.com/article/75-years-75-floors",
+   "kind": "secondary",
+   "opened": "2026-12-24"
+  },
+  {
+   "id": "EWCHI",
+   "title": "A Look at Safety Systems in a Modern High-Rise Elevator in Light of 2018 Chicago Incident (Elevator World)",
+   "url": "https://elevatorworld.com/?p=77825",
+   "kind": "secondary",
+   "opened": "2026-12-24"
+  },
+  {
+   "id": "EWUP",
+   "title": "Elevators Tend to \"Fall\" Upward, Too (Elevator World)",
+   "url": "https://elevatorworld.com/?p=35303",
+   "kind": "secondary",
+   "opened": "2026-12-24"
+  },
+  {
+   "id": "EWOTIS",
+   "title": "Elisha Otis' \"Improved Elevator\" (Elevator World, quoting the New York Tribune, May 30, 1854)",
+   "url": "https://elevatorworld.com/?p=44063",
+   "kind": "secondary",
+   "opened": "2026-12-24"
+  },
+  {
+   "id": "EWBUF",
+   "title": "Elevator Car Plunges, Does a = g? (Elevator World)",
+   "url": "https://elevatorworld.com/?p=111481",
+   "kind": "secondary",
+   "opened": "2026-12-24"
+  },
+  {
+   "id": "FE",
+   "title": "Bomber Hits Empire State Building; New York Gets Its Highest Fire (Fire Engineering, August 1, 1945)",
+   "url": "https://www.fireengineering.com/?p=305148",
+   "kind": "secondary",
+   "opened": "2026-12-24"
+  },
+  {
+   "id": "USNI",
+   "title": "A Coast Guardsman's Heroism at the Empire State Building (Naval History, U.S. Naval Institute, August 2025)",
+   "url": "https://www.usni.org/magazines/naval-history/2025/august/coast-guardsmans-heroism-empire-state-building",
+   "kind": "secondary",
+   "opened": "2026-12-24"
+  },
+  {
+   "id": "USCG",
+   "title": "Unsung Coast Guard Rescue: The Empire State Building Crash (U.S. Coast Guard News, via The Maritime Executive)",
+   "url": "https://maritime-executive.com/editorials/unsung-coast-guard-rescue-the-empire-state-building-crash",
+   "kind": "primary",
+   "opened": "2026-12-24"
+  },
+  {
+   "id": "PEOPLE",
+   "title": "20-Year-Old Was on Her Last Day at Work When a Plane Crash Caused Her Elevator to Plummet 80 Stories (PEOPLE, via AOL)",
+   "url": "https://www.aol.com/articles/20-old-her-last-day-231438756.html",
+   "kind": "secondary",
+   "opened": "2026-12-24"
+  },
+  {
+   "id": "WEIN",
+   "title": "Plummeting Fortune (Gene Weingarten, The Gene Pool)",
+   "url": "https://geneweingarten.substack.com/p/plummeting-fortune",
+   "kind": "secondary",
+   "opened": "2026-12-24"
+  },
+  {
+   "id": "MAL",
+   "title": "A Storied History (D. Malitz)",
+   "url": "https://dmalitz.substack.com/p/a-storied-history",
+   "kind": "secondary",
+   "opened": "2026-12-24"
+  },
+  {
+   "id": "WIKI",
+   "title": "1945 Empire State Building B-25 crash (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/1945_Empire_State_Building_B-25_crash",
+   "kind": "secondary",
+   "opened": "2026-12-24"
+  },
+  {
+   "id": "GWR",
+   "title": "Longest fall survived in a lift (elevator) (Guinness World Records)",
+   "url": "https://www.guinnessworldrecords.com/world-records/73541-longest-fall-survived-in-a-lift-elevator",
+   "kind": "primary",
+   "opened": "2026-12-24"
+  },
+  {
+   "id": "ABC19",
+   "title": "Former Hancock building broken elevator cable never caused 'freefall,' 3rd party inspection report says (ABC7 Chicago, 2019)",
+   "url": "https://abc7chicago.com/5264740",
+   "kind": "secondary",
+   "opened": "2026-12-24"
+  },
+  {
+   "id": "ABC18",
+   "title": "Chicago elevator fall in former John Hancock Building went 84 floors down tower (ABC7 Chicago, 2018)",
+   "url": "https://abc7chicago.com/6-trapped-in-chicago-skyscraper-elevator-drop-more-than-80-floors/4699395/",
+   "kind": "secondary",
+   "opened": "2026-12-24"
+  },
+  {
+   "id": "MSHA4",
+   "title": "Elevator Safety: Give the Miner a Brake (T. D. Barkand, U.S. Mine Safety and Health Administration)",
+   "url": "https://arlweb.msha.gov/s&hinfo/paper4.htm",
+   "kind": "primary",
+   "opened": "2026-12-24"
+  },
+  {
+   "id": "MSHA5",
+   "title": "Emergency Braking Systems for Mine Elevators (T. D. Barkand, U.S. Mine Safety and Health Administration)",
+   "url": "https://arlweb.msha.gov/s&hinfo/paper5.htm",
+   "kind": "primary",
+   "opened": "2026-12-24"
+  },
+  {
+   "id": "MASS",
+   "title": "Elevator 101: Introduction to Elevator Technology (Commonwealth of Massachusetts)",
+   "url": "https://www.mass.gov/doc/elevator-101-introduction-to-elevator-technology/download",
+   "kind": "primary",
+   "opened": "2026-12-24"
+  },
+  {
+   "id": "SCIAM",
+   "title": "Hold the Elevator: How Otis's Early Systems Worked (Scientific American blogs)",
+   "url": "https://www.scientificamerican.com/blog/anecdotes-from-the-archive/hold-the-elevator-how-otis-s-early-systems-worked/",
+   "kind": "secondary",
+   "opened": "2026-12-24"
+  },
+  {
+   "id": "NEII",
+   "title": "Elevator and Escalator Fact Sheet (National Elevator Industry, Inc., 2020)",
+   "url": "https://nationalelevatorindustry.org/wp-content/uploads/2020/07/NEII-Fact-Sheet-2020.pdf",
+   "kind": "primary",
+   "opened": "2026-12-24"
+  },
+  {
+   "id": "CPWR",
+   "title": "Deaths and Injuries Involving Elevators and Escalators (Center to Protect Workers' Rights, 2006, with Bureau of Labor Statistics data)",
+   "url": "https://stacks.cdc.gov/view/cdc/192921/cdc_192921_DS1.pdf",
+   "kind": "primary",
+   "opened": "2026-12-24"
+  }
+ ],
+ "claims": [
+  {
+   "text": "She's 20 years old. Her name is Betty Lou Oliver.",
+   "sources": [
+    "EW75",
+    "USNI",
+    "PEOPLE"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "She has about 75 floors to go.",
+   "sources": [
+    "EW75",
+    "GWR"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "July 28th, 1945. New York City. Thick fog. A B-25 bomber is flying low over Manhattan.",
+   "sources": [
+    "FE",
+    "GWR",
+    "WIKI"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "It left Massachusetts that morning, headed for Newark, New Jersey.",
+   "sources": [
+    "FE",
+    "WIKI"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "It hits the Empire State Building, near the 79th floor.",
+   "sources": [
+    "FE",
+    "PEOPLE",
+    "WIKI"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "14 people are killed. 3 on the plane, 11 in the building.",
+   "sources": [
+    "FE",
+    "PEOPLE",
+    "WIKI"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "And pieces of the plane tear into the elevator shafts.",
+   "sources": [
+    "FE",
+    "EW75"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "Betty Lou works here. She runs one of the elevators.",
+   "sources": [
+    "USNI",
+    "PEOPLE"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "These are fast. They can reach the 80th floor in about a minute.",
+   "sources": [
+    "FE"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "According to several accounts, this was supposed to be her last day on the job.",
+   "sources": [
+    "USNI",
+    "PEOPLE",
+    "WEIN"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "People still argue about how she ended up in this one.",
+   "sources": [
+    "PEOPLE",
+    "WEIN"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "These are the hoist ropes. Many elevators have four to six.",
+   "sources": [
+    "MASS"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "In one mine-safety paper, a single rope, less than an inch thick, could hold 32,000 pounds.",
+   "sources": [
+    "MSHA5"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "Chicago, 2018. 6 people are riding down from the 95th floor of the old Hancock tower. A rope breaks. The headlines said they fell 84 floors.",
+   "sources": [
+    "ABC18",
+    "EWCHI"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "The inspection report said something very different. 7 ropes. One broke. No free fall. And all 6 people got out.",
+   "sources": [
+    "ABC19",
+    "EWCHI"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "In a Coast Guard account, she hits the emergency button. Nothing happens.",
+   "sources": [
+    "USCG"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "The brake works backward from what you'd think. Electricity doesn't put it on. Springs do. Electricity holds it open.",
+   "sources": [
+    "MSHA5"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "That's the counterweight. It weighs as much as the empty elevator, plus almost half of a full load of people.",
+   "sources": [
+    "MASS",
+    "MSHA5",
+    "EWUP"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "One study found at least 18 cases, in just 5 years, of elevators slamming into the top of the shaft.",
+   "sources": [
+    "MSHA4"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "So the safety codes changed. Now they cover going up too fast, too.",
+   "sources": [
+    "EWUP"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "One writer describes her holding on to the walls, just to keep from floating.",
+   "sources": [
+    "WEIN"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "New York, 1854. A world's fair. Elisha Otis is riding a platform up and down. And every so often, he cuts the rope.",
+   "sources": [
+    "EWOTIS"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "The pull of the rope was holding back the catches. No pull, and they snap into the teeth on each side.",
+   "sources": [
+    "SCIAM"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "Your elevator has its own version. They're called the safeties. Steel jaws, riding right next to the rails.",
+   "sources": [
+    "EWCHI",
+    "MASS"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "See that thin rope? It runs up to a wheel called the governor. Go too fast, and weights swing out. The governor grabs the rope. That yanks the jaws shut, and they bite the rails.",
+   "sources": [
+    "EWCHI",
+    "MASS"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "Say you fall 10 floors. With nothing slowing you down, you'd hit at more than 50 miles an hour. A good jump takes off maybe 6.",
+   "sources": [],
+   "status": "verified",
+   "note": "Our own calculation. A free fall of 100 to 120 feet with no friction ends at about 55 to 60 mph. A jump of 1.2 to 1.5 feet starts at about 6 to 6.7 mph."
+  },
+  {
+   "text": "There's one last thing down here. It's called a buffer. It's made for an elevator going a little too fast. Not for one in free fall.",
+   "sources": [
+    "EWBUF"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "Car number 6.",
+   "sources": [
+    "EW75",
+    "USNI",
+    "PEOPLE"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "One of its engines ripped through the shaft. According to the trade magazine Elevator World, it cut the hoist ropes. But first, it cut the thin one.",
+   "sources": [
+    "EW75"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "What probably saved her wasn't a safety device at all. The air underneath had nowhere to go, so it pushed back. And at the bottom, steel cables had piled up like a giant spring.",
+   "sources": [
+    "EW75",
+    "GWR"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "Firefighters cut a hole, but it was too small for a firefighter in full gear.",
+   "sources": [
+    "USNI",
+    "USCG"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "There was a teenager with them. 17 years old, 8 months into his Coast Guard medical training.",
+   "sources": [
+    "USCG",
+    "USNI"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "He grabbed a first aid kit from a drugstore and ran to help.",
+   "sources": [
+    "USCG",
+    "USNI"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "Her back was broken. She was badly burned. And she was alive.",
+   "sources": [
+    "USCG",
+    "USNI",
+    "WIKI"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "About 4 months later, she left the hospital.",
+   "sources": [
+    "MAL",
+    "PEOPLE"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "It's still the longest elevator fall anyone has ever survived.",
+   "sources": [
+    "GWR"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "In later high-rises, the safety system went on the side farthest from the outside wall. Old-timers had a saying. Hide the governor rope behind the hoist ropes.",
+   "sources": [
+    "EW75"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "The elevator industry estimates Americans take about 20 billion rides a year.",
+   "sources": [
+    "NEII"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "When safety researchers looked at people killed using elevators at work, the biggest cause was falls. Almost all of them, into the shaft.",
+   "sources": [
+    "CPWR"
+   ],
+   "status": "verified"
+  },
+  {
+   "text": "18 of them died because the door opened, and there was no elevator there.",
+   "sources": [
+    "CPWR"
+   ],
+   "status": "verified"
+  }
+ ]
+}
